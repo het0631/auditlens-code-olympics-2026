@@ -1,0 +1,13 @@
+{
+  "columns": {
+    "site_id": {"type": "text", "required": true},
+    "observed": {"type": "date", "required": true},
+    "temperature": {"type": "decimal", "required": true, "min": "-40", "max": "65", "anomaly": true},
+    "humidity": {"type": "decimal", "required": true, "min": "0", "max": "100"},
+    "sensor_online": {"type": "boolean", "required": true},
+    "calibrated": {"type": "date", "required": true}
+  },
+  "unique": [["site_id", "observed"]],
+  "ordered": [["calibrated", "observed"]],
+  "allow_extra": false
+}
