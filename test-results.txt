@@ -1,0 +1,49 @@
+test_anomaly_excludes_domain_invalid (test_auditlens.AuditTests.test_anomaly_excludes_domain_invalid) ... ok
+test_cross_field_comparison (test_auditlens.AuditTests.test_cross_field_comparison) ... ok
+test_domain_inclusive_exact (test_auditlens.AuditTests.test_domain_inclusive_exact) ... ok
+test_evidence_cap_and_exact_totals (test_auditlens.AuditTests.test_evidence_cap_and_exact_totals) ... ok
+test_extra_column_allowed (test_auditlens.AuditTests.test_extra_column_allowed) ... ok
+test_header_errors (test_auditlens.AuditTests.test_header_errors) ... ok
+test_html_escaping (test_auditlens.AuditTests.test_html_escaping) ... ok
+test_insufficient_and_zero_iqr (test_auditlens.AuditTests.test_insufficient_and_zero_iqr) ... ok
+test_large_deterministic_input (test_auditlens.AuditTests.test_large_deterministic_input) ... ok
+test_numeric_unique_and_composite (test_auditlens.AuditTests.test_numeric_unique_and_composite) ... ok
+test_outlier_warning_not_invalid (test_auditlens.AuditTests.test_outlier_warning_not_invalid) ... ok
+test_pass (test_auditlens.AuditTests.test_pass) ... ok
+test_repeatable_and_hash_sensitive (test_auditlens.AuditTests.test_repeatable_and_hash_sensitive) ... ok
+test_typed_allowed (test_auditlens.AuditTests.test_typed_allowed) ... ok
+test_width_and_missing_not_double_counted (test_auditlens.AuditTests.test_width_and_missing_not_double_counted) ... ok
+test_work_limits (test_auditlens.AuditTests.test_work_limits) ... ok
+test_zero_examples (test_auditlens.AuditTests.test_zero_examples) ... ok
+test_bad_path (test_auditlens.CLITests.test_bad_path) ... ok
+test_exit_codes_and_outputs (test_auditlens.CLITests.test_exit_codes_and_outputs) ... ok
+test_refuse_overwrite_inputs (test_auditlens.CLITests.test_refuse_overwrite_inputs) ... ok
+test_bad_quoting (test_auditlens.CSVTests.test_bad_quoting) ... ok
+test_bom_and_standalone_cr (test_auditlens.CSVTests.test_bom_and_standalone_cr) ... ok
+test_cell_limit (test_auditlens.CSVTests.test_cell_limit) ... ok
+test_column_limit (test_auditlens.CSVTests.test_column_limit) ... ok
+test_empty_and_trailing_fields (test_auditlens.CSVTests.test_empty_and_trailing_fields) ... ok
+test_invalid_bytes (test_auditlens.CSVTests.test_invalid_bytes) ... ok
+test_quoted_multiline_and_line_numbers (test_auditlens.CSVTests.test_quoted_multiline_and_line_numbers) ... ok
+test_random_malformed_quotes (test_auditlens.CSVTests.test_random_malformed_quotes) ... ok
+test_random_round_trip_against_stdlib (test_auditlens.CSVTests.test_random_round_trip_against_stdlib) ... ok
+test_allow_extra_boolean (test_auditlens.ContractTests.test_allow_extra_boolean) ... ok
+test_anomaly_requires_numeric (test_auditlens.ContractTests.test_anomaly_requires_numeric) ... ok
+test_duplicate_json_keys (test_auditlens.ContractTests.test_duplicate_json_keys) ... ok
+test_invalid_bounds (test_auditlens.ContractTests.test_invalid_bounds) ... ok
+test_invalid_rules (test_auditlens.ContractTests.test_invalid_rules) ... ok
+test_json_nan_and_invalid_byte (test_auditlens.ContractTests.test_json_nan_and_invalid_byte) ... ok
+test_non_object (test_auditlens.ContractTests.test_non_object) ... ok
+test_strict_boolean_settings (test_auditlens.ContractTests.test_strict_boolean_settings) ... ok
+test_unknown_fields (test_auditlens.ContractTests.test_unknown_fields) ... ok
+test_boolean (test_auditlens.ValueTests.test_boolean) ... ok
+test_exact_decimal (test_auditlens.ValueTests.test_exact_decimal) ... ok
+test_exact_quantile (test_auditlens.ValueTests.test_exact_quantile) ... ok
+test_forbidden_numeric_forms (test_auditlens.ValueTests.test_forbidden_numeric_forms) ... ok
+test_leap_year (test_auditlens.ValueTests.test_leap_year) ... ok
+test_numeric_aliases (test_auditlens.ValueTests.test_numeric_aliases) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 0.453s
+
+OK
