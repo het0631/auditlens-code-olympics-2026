@@ -1,0 +1,160 @@
+{
+  "anomaly_fences": {
+    "temperature": {
+      "lower": "433/20",
+      "n": 13,
+      "q1": "221/10",
+      "q3": "112/5",
+      "status": "checked",
+      "upper": "457/20"
+    }
+  },
+  "contract_sha256": "caa7dfb20b8d872ef881b988e82f0dc2463fa827f8ab0a48b3c80060ae5d4952",
+  "errors": 8,
+  "examples": [
+    {
+      "code": "DUPLICATE",
+      "column": "site_id+observed",
+      "detail": "matches data record 2",
+      "line": 12,
+      "record": 11,
+      "severity": "error",
+      "value": "",
+      "value_truncated": false
+    },
+    {
+      "code": "TYPE",
+      "column": "temperature",
+      "detail": "expected a finite base-10 decimal, no exponent",
+      "line": 13,
+      "record": 12,
+      "severity": "error",
+      "value": "NaN",
+      "value_truncated": false
+    },
+    {
+      "code": "MAX",
+      "column": "humidity",
+      "detail": "above maximum",
+      "line": 13,
+      "record": 12,
+      "severity": "error",
+      "value": "105",
+      "value_truncated": false
+    },
+    {
+      "code": "REQUIRED",
+      "column": "humidity",
+      "detail": "empty cell",
+      "line": 14,
+      "record": 13,
+      "severity": "error",
+      "value": "",
+      "value_truncated": false
+    },
+    {
+      "code": "TYPE",
+      "column": "sensor_online",
+      "detail": "expected true or false",
+      "line": 14,
+      "record": 13,
+      "severity": "error",
+      "value": "yes",
+      "value_truncated": false
+    },
+    {
+      "code": "ORDER",
+      "column": "calibrated \u2264 observed",
+      "detail": "left field exceeds right field",
+      "line": 14,
+      "record": 13,
+      "severity": "error",
+      "value": "",
+      "value_truncated": false
+    },
+    {
+      "code": "TYPE",
+      "column": "observed",
+      "detail": "invalid calendar date",
+      "line": 15,
+      "record": 14,
+      "severity": "error",
+      "value": "2026-02-30",
+      "value_truncated": false
+    },
+    {
+      "code": "MAX",
+      "column": "temperature",
+      "detail": "above maximum",
+      "line": 16,
+      "record": 15,
+      "severity": "error",
+      "value": "89",
+      "value_truncated": false
+    },
+    {
+      "code": "OUTLIER",
+      "column": "temperature",
+      "detail": "outside exact Tukey fences [433/20, 457/20]; review, not error",
+      "line": 11,
+      "record": 10,
+      "severity": "warning",
+      "value": "42.0",
+      "value_truncated": false
+    }
+  ],
+  "findings": {
+    "DUPLICATE": 1,
+    "MAX": 2,
+    "ORDER": 1,
+    "OUTLIER": 1,
+    "REQUIRED": 1,
+    "TYPE": 3
+  },
+  "format": "auditlens/v1",
+  "input_sha256": "97b56b5c5d51ee997472d207e838c7f62cfe19cc2b8b4353ef3f1c41886b3314",
+  "invalid_records": 5,
+  "omitted_examples": 0,
+  "passed": false,
+  "profiles": {
+    "calibrated": {
+      "domain_invalid": 0,
+      "invalid_type": 0,
+      "missing": 0,
+      "parsed": 15
+    },
+    "humidity": {
+      "domain_invalid": 1,
+      "invalid_type": 0,
+      "missing": 1,
+      "parsed": 14
+    },
+    "observed": {
+      "domain_invalid": 0,
+      "invalid_type": 1,
+      "missing": 0,
+      "parsed": 14
+    },
+    "sensor_online": {
+      "domain_invalid": 0,
+      "invalid_type": 1,
+      "missing": 0,
+      "parsed": 14
+    },
+    "site_id": {
+      "domain_invalid": 0,
+      "invalid_type": 0,
+      "missing": 0,
+      "parsed": 15
+    },
+    "temperature": {
+      "domain_invalid": 1,
+      "invalid_type": 1,
+      "missing": 0,
+      "parsed": 14
+    }
+  },
+  "records": 15,
+  "valid_records": 10,
+  "warnings": 1
+}

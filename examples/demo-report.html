@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AuditLens | Evidence report</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6fa;color:#182b42;font:15px/1.5 system-ui,sans-serif}
+main{max-width:1160px;margin:auto;padding:32px 20px 70px}header{padding:28px;border-radius:18px;background:#142b43;color:white}
+h1{margin:0;font-size:36px}h2{margin:30px 0 10px}.status{color:#bce9d9;font-weight:700;letter-spacing:.08em}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:12px;margin:18px 0}
+.metric{border:1px solid #dbe3ea;background:white;padding:18px;border-radius:12px}
+.metric span{display:block;color:#526579;font-size:13px}.metric strong{font-size:34px}
+.scroll{overflow:auto;border:1px solid #dbe3ea;background:white;border-radius:12px}
+table{border-collapse:collapse;width:100%;text-align:left}td,th{padding:12px;border-bottom:1px solid #e5eaf0;vertical-align:top;overflow-wrap:anywhere}
+th{background:#e8eef4;font-size:12px}td{max-width:310px}code{overflow-wrap:anywhere;font-size:11px}.caption{color:#536676}
+</style><main><header><p class="status">REVIEW REQUIRED</p><h1>AuditLens</h1>
+<p>Deterministic data quality audit • exact rules, traceable evidence</p></header>
+<div class="metrics"><div class="metric"><span>Records</span><strong>15</strong></div><div class="metric"><span>Valid records</span><strong>10</strong></div><div class="metric"><span>Errors</span><strong>8</strong></div><div class="metric"><span>Warnings</span><strong>1</strong></div></div>
+<p class="caption">A warning is a review signal, not proof of bad data. Valid records have no hard rule errors.</p>
+<h2>Finding counts</h2><div class="scroll"><table><thead><tr><th>Rule</th><th>Count</th></tr></thead><tbody><tr><td>DUPLICATE</td><td>1</td></tr><tr><td>MAX</td><td>2</td></tr><tr><td>ORDER</td><td>1</td></tr><tr><td>OUTLIER</td><td>1</td></tr><tr><td>REQUIRED</td><td>1</td></tr><tr><td>TYPE</td><td>3</td></tr></tbody></table></div>
+<h2>Field profiles</h2><div class="scroll"><table><thead><tr><th>Field</th><th>Parsed</th><th>Missing</th><th>Type failures</th><th>Domain failures</th></tr></thead><tbody><tr><td>site_id</td><td>15</td><td>0</td><td>0</td><td>0</td></tr><tr><td>observed</td><td>14</td><td>0</td><td>1</td><td>0</td></tr><tr><td>temperature</td><td>14</td><td>0</td><td>1</td><td>1</td></tr><tr><td>humidity</td><td>14</td><td>1</td><td>0</td><td>1</td></tr><tr><td>sensor_online</td><td>14</td><td>0</td><td>1</td><td>0</td></tr><tr><td>calibrated</td><td>15</td><td>0</td><td>0</td><td>0</td></tr></tbody></table></div>
+<h2>Evidence</h2><p class="caption">0 additional findings omitted from examples; totals remain complete.</p>
+<div class="scroll"><table><thead><tr><th>Record</th><th>Line</th><th>Field</th><th>Severity</th><th>Code</th><th>Reason</th><th>Value preview</th></tr></thead><tbody><tr><td>11</td><td>12</td><td>site_id+observed</td><td>error</td><td>DUPLICATE</td><td>matches data record 2</td><td></td></tr><tr><td>12</td><td>13</td><td>temperature</td><td>error</td><td>TYPE</td><td>expected a finite base-10 decimal, no exponent</td><td>NaN</td></tr><tr><td>12</td><td>13</td><td>humidity</td><td>error</td><td>MAX</td><td>above maximum</td><td>105</td></tr><tr><td>13</td><td>14</td><td>humidity</td><td>error</td><td>REQUIRED</td><td>empty cell</td><td></td></tr><tr><td>13</td><td>14</td><td>sensor_online</td><td>error</td><td>TYPE</td><td>expected true or false</td><td>yes</td></tr><tr><td>13</td><td>14</td><td>calibrated ≤ observed</td><td>error</td><td>ORDER</td><td>left field exceeds right field</td><td></td></tr><tr><td>14</td><td>15</td><td>observed</td><td>error</td><td>TYPE</td><td>invalid calendar date</td><td>2026-02-30</td></tr><tr><td>15</td><td>16</td><td>temperature</td><td>error</td><td>MAX</td><td>above maximum</td><td>89</td></tr><tr><td>10</td><td>11</td><td>temperature</td><td>warning</td><td>OUTLIER</td><td>outside exact Tukey fences [433/20, 457/20]; review, not error</td><td>42.0</td></tr></tbody></table></div>
+<h2>Reproducibility</h2><p>CSV SHA-256: <code>97b56b5c5d51ee997472d207e838c7f62cfe19cc2b8b4353ef3f1c41886b3314</code></p><p>Contract SHA-256: <code>caa7dfb20b8d872ef881b988e82f0dc2463fa827f8ab0a48b3c80060ae5d4952</code></p>
+</main></html>
